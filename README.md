@@ -18,7 +18,7 @@ I'm an AI Automation Engineer at AH Engineering Services (AHES, UK, remote) sinc
 
 - 🏗️ **At AHES:** built a system that turns 6,400+ project emails into 11,500+ source-traced facts for UK hospital construction projects, with 80% lower LLM token use and +42% extraction recall (confidential, so no client details)
 - 🛡️ **[blue-harness](https://github.com/seifheakal/blue-harness)** (open source): a build-time audit, harden and verify harness that makes shipped native binaries and mobile apps expensive to reverse-engineer, and measures how expensive
-- 🏆 **Top 3 graduation project** at Cairo University: [ATHAR](https://github.com/MRKDaGods/ATHAR), multi-camera tracking and re-identification at 93.3% mAP on VeRi-776 (paper in preparation)
+- 🏆 **2nd place among all Engineering-faculty graduation projects** at Cairo University: [ATHAR](https://github.com/MRKDaGods/ATHAR), multi-camera tracking and re-identification at 93.3% mAP on VeRi-776 (paper in preparation)
 - 🎓 IBM **Cybersecurity Analyst** Professional Certificate · ISTQB Foundation · McKinsey.org Forward
 
 <br/>
